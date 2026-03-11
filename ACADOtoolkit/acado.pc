@@ -1,0 +1,8 @@
+Name: ACADO Toolkit
+Description: Toolkit for Automatic Control and Dynamic Optimization
+URL: http://www.acadotoolkit.org
+Version: 1.2.2beta
+Libs: -L/home/wfaff2/桌面/ACADOtoolkit/lib -lacado_toolkit_s
+Cflags: -I/home/wfaff2/桌面/ACADOtoolkit -I/home/wfaff2/桌面/ACADOtoolkit/acado -I/home/wfaff2/桌面/ACADOtoolkit/external_packages -I/home/wfaff2/桌面/ACADOtoolkit/external_packages/qpOASES-3.2.0/include -I/home/wfaff2/桌面/ACADOtoolkit
+qpOASESsrc= /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/Bounds.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/CyclingManager.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/MessageHandling.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/QProblem.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/Utils.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/Constraints.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/Indexlist.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/QProblemB.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/SubjectTo.cpp /home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC/EXTRAS/SolutionAnalysis.cpp
+qpOASESinc= -I/home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/ -I/home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/INCLUDE -I/home/wfaff2/桌面/ACADOtoolkit/external_packages/qpoases/SRC
